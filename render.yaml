@@ -1,0 +1,14 @@
+# render.yaml - Render.com configuration
+services:
+  - type: web
+    name: polyguard-backend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: PROXY_URL
+        value: https://misty-hill-08bsda.bigdestiny-bd.workers.dev
+      - key: MAX_MARKETS
+        value: 100

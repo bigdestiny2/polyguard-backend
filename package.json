@@ -1,0 +1,27 @@
+{
+  "name": "polyguard-backend",
+  "version": "1.0.0",
+  "description": "24/7 Polymarket insider trading monitor backend",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "sql.js": "^1.10.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/ws": "^8.5.10",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
